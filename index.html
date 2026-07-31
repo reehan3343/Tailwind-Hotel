@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hotel</title>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Kurale&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"  rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body style="font-family: 'Kurale', sans-serif;">
+    <!-- Navigation Start -->
+    <nav class="bg-[#222222cc] fixed top-0 left-0 w-[100%] z-[2] lg:px-[200px] md:px-[40px] px-[10px] py-4 flex justify-between items-center">
+        <div class="wrapper flex items-center">
+            <div class="logo me-6"><img src="images/logo.png" class="w-[100%]" alt=""></div>
+            <ul class="links lg:flex hidden">
+                <li class="me-6"><a href="#" class="text-white duration-300 hover:text-[#0984e3]">Home</a></li>
+                <li class="me-6"><a href="#" class="text-white duration-300 hover:text-[#0984e3]">Rooms</a></li>
+                <li><a href="#" class="text-white duration-300 hover:text-[#0984e3]">Pages</a></li>
+            </ul>
+        </div>
+        <div class="button lg:hidden inline">
+            <a href="#" class="text-[24px] text-white pe-1"><i class="fa fa-bars" aria-hidden="true"></i></a>
+        </div>
+        <div class="button lg:inline hidden">
+            <a href="#" class="text-white lg:text-[16px] md:text-[14px] text-[12px] bg-[#0984e3] px-5 py-[6px]">BOOK NOW</a>
+        </div>
+    </nav>
+    <!-- Navigation End -->
+
+
+    <!-- Header Start -->
+    <header>
+        <div class="wrapper relative">
+            <div class="image h-screen"><img src="images/header.jpg" class="object-cover h-[100%] w-[100%]" alt="">
+            </div>
+            <div class="texts absolute top-0 left-0 w-[100%] h-[100%] flex justify-center items-center">
+                <div class="wrapper text-center">
+                    <h1 class="text-white lg:text-6xl md:text-5xl text-4xl lg:mb-[60px] md:mb-[50px] mb-[40px]">ENJOY A LUXURY EXPERIENCE</h1>
+                    <form>
+                        <div class="form_area lg:flex md:flex justify-center items-end">
+                            <div class="input_group lg:me-3 md:me-3 lg:mb-0 mb-3">
+                                <p class="text-white text-center mb-2">Check In</p>
+                                <input type="date" class="bg-white px-4 py-2">
+                            </div>
+                            <div class="input_group lg:me-3 md:me-3 lg:mb-0 mb-4">
+                                <p class="text-white text-center mb-2">Check Out</p>
+                                <input type="date" class="bg-white px-4 py-2">
+                            </div>
+                            <button href="#" class="text-white bg-[#0984e3] px-6 h-[40px] duration-300 hover:bg-[#0767b2] lg:mb-0 md:mb-3 mb-0">Check Availability</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Header End -->
+
+
+    <!-- Welcome Start -->
+    <section class="welcome lg:py-[100px] md:py-[60px] py-[38px] lg:px-[200px] md:px-[20px] px-[10px] grid lg:grid-cols-2 grid-cols-1 gap-6 items-center justify-center">
+        <div class="header w-[153px] mx-auto lg:text-start text-center">
+            <p class="text-shadow-lg/30 lg:text-[18px] md:text-[16px] text-[14px]">WELCOME TO</p>
+            <h1 class="lg:text-4xl md:text-3xl text-2xl">Our Hotel</h1>
+        </div>
+        <p class="lg:text-[16px] md:text-[14px] text-[12px] lg:text-sm/7 md:text-sm/6 lg:text-start text-center" style="font-family: 'Roboto', sans-serif;">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Incidunt iure temporibus dolorum consectetur eligendi, optio
+        laborum et. Sunt quis, modi minus dignissimos ut quisquam. Iste atque ab assumenda ad voluptatibus? Lorem ipsum dolor
+        sit amet consectetur adipisicing elit. Deleniti maxime consequatur eveniet odit doloribus quod quisquam minima unde ab
+        vitae enim ipsa autem, minus iusto saepe commodi cumque officiis est.</p>
+    </section>
+    <!-- Welcome End -->
+
+    
+    <!-- Services Start -->
+    <section class="service lg:py-[100px] md:py-[60px] py-[38px] lg:px-[200px] md:px-[20px] px-[10px] bg-[#f9f9ff]">
+        <div class="headline text-center lg:mb-[50px] md:mb-8 mb-7">
+            <h1 class="lg:text-3xl md:text-2xl text-[20px] mb-3">Providing Quality Services</h1>
+            <p class="lg:text-[16px] md:text-[14px] text-[12px]" style="font-family: 'Roboto', sans-serif;">ONE OF THE BEST PLACES TO RELAX & ENJOY</p>
+        </div>
+        <div class="items grid lg:grid-cols-2 md:grid-cols-2 grid-cols-1 lg:gap-9 md:gap-6 gap-3">
+            <div class="item relative overflow-hidden rounded-2xl">
+                <div class="image"><img src="images/service/1.jpg" class="w-[100%]" alt=""></div>
+                <div class="texts absolute bottom-0 left-0 w-[100%] h-[100%] flex items-end justify-start lg:p-7 md:p-5 p-4 bg-[#22222280] duration-600 hover:bg-[#00000000] cursor-pointer">
+                    <div class="wrapper">
+                        <h5 class="text-white lg:text-2xl md:text-[20px] text-[18px] lg:mb-1 mb-0">Executive Room</h5>
+                        <p class="lg:text-[16px] md:text-[14px] text-[12px] text-white" style="font-family: 'Roboto', sans-serif;">Know more</p>
+                    </div>
+                </div>
+            </div>
+            <div class="wrapper grid lg:gap-9 md:gap-6 gap-3">
+                <div class="wrapper grid lg:grid-cols-2 md:grid-cols-2 grid-cols-1 lg:gap-9 md:gap-6 gap-3">
+                    <div class="item col-span-full relative overflow-hidden rounded-2xl">
+                        <div class="image"><img src="images/service/2.jpg" class="w-[100%]" alt=""></div>
+                        <div class="texts absolute bottom-0 left-0 w-[100%] h-[100%] flex items-end justify-start lg:p-7 md:p-5 p-4 bg-[#22222280] duration-600 hover:bg-[#00000000] cursor-pointer">
+                            <div class="wrapper">
+                                <h5 class="text-white lg:text-2xl md:text-[20px] text-[18px] lg:mb-1 mb-0">Swimming Pool</h5>
+                                <p class="lg:text-[16px] md:text-[14px] text-[12px] text-white" style="font-family: 'Roboto', sans-serif;">Know more</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item relative overflow-hidden rounded-2xl">
+                        <div class="image"><img src="images/service/3.jpg" class="w-[100%]" alt=""></div>
+                        <div class="texts absolute bottom-0 left-0 w-[100%] h-[100%] flex items-end justify-start lg:p-7 md:p-5 p-4 bg-[#22222280] duration-600 hover:bg-[#00000000] cursor-pointer">
+                            <div class="wrapper">
+                                <h5 class="text-white lg:text-2xl md:text-[20px] text-[18px] lg:mb-1 mb-0">Honeymoon Special</h5>
+                                <p class="lg:text-[16px] md:text-[14px] text-[12px] text-white" style="font-family: 'Roboto', sans-serif;">Know more</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="item relative overflow-hidden rounded-2xl">
+                        <div class="image"><img src="images/service/4.jpg" class="w-[100%]" alt=""></div>
+                        <div class="texts absolute bottom-0 left-0 w-[100%] h-[100%] flex items-end justify-start lg:p-7 md:p-5 p-4 bg-[#22222280] duration-600 hover:bg-[#00000000] cursor-pointer">
+                            <div class="wrapper">
+                                <h5 class="text-white lg:text-2xl md:text-[20px] text-[18px] lg:mb-1 mb-0">Buffet Drinks</h5>
+                                <p class="lg:text-[16px] md:text-[14px] text-[12px] text-white" style="font-family: 'Roboto', sans-serif;">Know more</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Services End -->
+
+
+    <!-- Rooms Start -->
+    <section class="room lg:py-[100px] md:py-[60px] py-[38px] lg:px-[200px] md:px-[20px] px-[10px]">
+        <div class="headline text-center lg:mb-[50px] md:mb-8 mb-7">
+            <h1 class="lg:text-3xl md:text-2xl text-[20px] mb-3">Our Gorgeous Rooms</h1>
+            <p class="lg:text-[16px] md:text-[14px] text-[12px]" style="font-family: 'Roboto', sans-serif;">ONE OF THE BEST PLACES TO RELAX & ENJOY</p>
+        </div>
+        <div class="item grid lg:grid-cols-2 grid-cols-1 gap-0">
+            <div class="texts">
+                
+            </div>
+        </div>
+    </section>
+    <!-- Rooms End -->
+
+
+    <!-- Testimonial Start -->
+    <section class="testimonial lg:py-[100px] md:py-[60px] py-[38px] lg:px-[200px] md:px-[20px] px-[10px] bg-[#f9f9ff]">
+        <div class="headline text-center lg:mb-[50px] md:mb-8 mb-7">
+            <h1 class="lg:text-3xl md:text-2xl text-[20px] mb-3">What Others Say</h1>
+            <p class="lg:text-[16px] md:text-[14px] text-[12px]" style="font-family: 'Roboto', sans-serif;">PEOPLE LOVE OUR HOTEL</p>
+        </div>
+        <div class="reviews grid lg:grid-cols-2 md:grid-cols-2 grid-cols-1 lg:gap-9 md:gap-6 gap-3">
+            <div class="review bg-white p-4 flex rounded-2xl">
+                <div class="avatar lg:me-6 md:me-5 me-4"><img src="images/testimonial/1.jpg" class="rounded-full w-[100%]" alt=""></div>
+                <div class="texts">
+                    <p class="lg:text-[16px] md:text-[14px] text-[12px] mb-3" style="font-family: 'Roboto', sans-serif;">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim veniam, quis nostrudale exercitation ullamco ex ea commodo consequat.</p>
+                    <h5 class="lg:text-[20px] md:text-[18px] text-[16px]">Excepteur Sint</h5>
+                    <p class="lg:text-[16px] md:text-[14px] text-[12px]" style="font-family: 'Roboto', sans-serif;">Designer</p>
+                </div>
+            </div>
+            <div class="review bg-white p-4 flex rounded-2xl">
+                <div class="avatar lg:me-6 md:me-5 me-4"><img src="images/testimonial/2.jpg" class="rounded-full w-[100%]" alt=""></div>
+                <div class="texts">
+                    <p class="lg:text-[16px] md:text-[14px] text-[12px] mb-3" style="font-family: 'Roboto', sans-serif;">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim veniam, quis nostrudale exercitation ullamco ex ea commodo consequat.</p>
+                    <h5 class="lg:text-[20px] md:text-[18px] text-[16px]">Excepteur Sint</h5>
+                    <p class="lg:text-[16px] md:text-[14px] text-[12px]" style="font-family: 'Roboto', sans-serif;">Developer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonial End -->
+
+
+    <!-- Google Maps Start -->
+    <section class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d2559.1303295798357!2d-73.46470311315592!3d40.76080405751642!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sbd!4v1785393418966!5m2!1sen!2sbd" width="100%" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </section>
+    <!-- Google Maps End -->
+    
+    
+    <!-- Footer Start -->
+    <footer class="bg-[#222]" style="font-family: 'Roboto', sans-serif;">
+        <div class="wrapper lg:py-[80px] md:py-[60px] py-[38px] lg:px-[200px] md:px-[20px] px-[10px] grid lg:grid-cols-9 md:grid-cols-2 grid-cols-1 gap-9">
+            <div class="item lg:col-span-3">
+                <div class="logo lg:mb-5 mb-4"><img src="images/logo.png" class="w-[180px]" alt=""></div>
+                <p class="text-[#e6e6e6] lg:text-[14px] md:text-[12px] text-[10px] lg:leading-7 md:leading-6 leading-5"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste nemo perspiciatis illo in possimus dicta placeat hic voluptatibus neque, provident qui dolores quibusdam sit voluptates blanditiis odit, deleniti fuga. Eos.</p>
+            </div>
+            <div class="item lg:col-span-2">
+                <h5 class="lg:text-[17px] md:text-[15px] text-[13px] text-[#e6e6e6] lg:mb-5 mb-4">CONTACT US</h5>
+                <div class="socials">
+                    <div class="social mb-4 flex lg:text-[14px] md:text-[12px] text-[10px] text-[#e6e6e6]">
+                        <div class="icon me-5"><i class="fa fa-phone" aria-hidden="true"></i></div>
+                        <p>00 (958) 9865 562</p>
+                    </div>
+                    <div class="social mb-4 flex lg:text-[14px] md:text-[12px] text-[10px] text-[#e6e6e6]">
+                        <div class="icon me-5"><i class="fa fa-envelope" aria-hidden="true"></i></div>
+                        <p>support@mymail.com</p>
+                    </div>
+                    <div class="social flex lg:text-[14px] md:text-[12px] text-[10px] text-[#e6e6e6]">
+                        <div class="icon me-5"><i class="fa fa-map-marker" aria-hidden="true"></i></div>
+                        <p>329 Queensberry Street, North Melbourne VIC 3051, USA</p>
+                    </div>
+                </div>
+            </div>
+            <div class="item lg:col-span-2">
+                <h5 class="lg:text-[17px] md:text-[15px] text-[13px] text-[#e6e6e6] lg:mb-5 mb-4">SERVICES</h5>
+                <ul class="services">
+                    <li class="mb-3"><a href="#" class="text-white duration-300 hover:text-[#0984e3] hover:underline lg:text-[14px] md:text-[12px] text-[10px]">Rooms</a></li>
+                    <li class="mb-3"><a href="#" class="text-white duration-300 hover:text-[#0984e3] hover:underline lg:text-[14px] md:text-[12px] text-[10px]">Food & Drinks</a></li>
+                    <li class="mb-3"><a href="#" class="text-white duration-300 hover:text-[#0984e3] hover:underline lg:text-[14px] md:text-[12px] text-[10px]">Incentives</a></li>
+                    <li><a href="#" class="text-white duration-300 hover:text-[#0984e3] hover:underline lg:text-[14px] md:text-[12px] text-[10px]">Swimming Pool</a></li>
+                </ul>
+            </div>
+            <div class="item lg:col-span-2">
+                <h5 class="lg:text-[17px] md:text-[15px] text-[13px] text-[#e6e6e6]">STAY IN TOUCH</h5>
+                <p class="lg:text-[14px] md:text-[12px] text-[10px] text-[#e6e6e6] lg:my-5 my-4">Sign up here to receive interesting news and updates.</p>
+                <form>
+                    <div class="input_group relative">
+                        <input type="text" class="bg-white rounded-none border border-zinc-300 duration-300 hover:border-[#212529] px-4 py-2 w-[100%]" placeholder="Email Address">
+                        <div class="icon absolute top-0 right-0 py-2 px-4 bg-[#e6e6e6] cursor-pointer"><i class="fa fa-paper-plane" aria-hidden="true"></i></div>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="copyright border-t border-zinc-500 lg:p-8 md:p-7 p-6">
+            <p class="text-[12px] text-[#e6e6e6] text-center">© Copyright All Right Reserved. Your Hotel.</p>
+        </div>
+    </footer>
+    <!-- Footer End -->
+</body>
+</html>
